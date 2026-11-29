@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "t01-p04-type-safe-courier-rate-calculator"
+version = "0.1.0"
+description = "Type-safe courier rate calculator using Literal hints and Decimal"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Ashish Srivastava", email = "isroasaws@gmail.com" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.black]
+line-length = 88
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
