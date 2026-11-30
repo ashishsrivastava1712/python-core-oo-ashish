@@ -3,3 +3,8 @@
 Hands-on Python programming assignments and modular packages covering syntax, dynamic typing, type hints, collections, comprehensions, functions, modules, virtual environments, object-oriented programming, inheritance, polymorphism, dataclasses, and exception handling.
 
 Author: Ashish Srivastava
+
+## Completed Topics
+- **T01**: Python Syntax, Dynamic Typing, and Type Hints (`t01-p01` to `t01-p05`)
+
+Documentation synced (rev 10). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
