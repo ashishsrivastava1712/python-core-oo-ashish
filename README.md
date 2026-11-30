@@ -8,4 +8,4 @@ Author: Ashish Srivastava
 - **T01**: Python Syntax, Dynamic Typing, and Type Hints (`t01-p01` to `t01-p05`)
 - **T02**: Python Collections (`t02-p01` to `t02-p05`)
 
-Documentation synced (rev 19). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 20). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
