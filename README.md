@@ -7,4 +7,4 @@ Author: Ashish Srivastava
 ## Completed Topics
 - **T01**: Python Syntax, Dynamic Typing, and Type Hints (`t01-p01` to `t01-p05`)
 
-Documentation synced (rev 10). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 12). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
