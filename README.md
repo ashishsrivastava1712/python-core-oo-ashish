@@ -3,3 +3,7 @@
 Hands-on Python programming assignments and modular packages covering syntax, dynamic typing, type hints, collections, comprehensions, and functions.
 
 Author: Ashish Srivastava
+
+## Completed Topics (v1.0.0)
+- **T01**: Python Syntax, Dynamic Typing, and Type Hints (`t01-p01` to `t01-p05`)
+- **T02**: Python Collections (`t02-p01` to `t02-p05`)
