@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social-network-follow-suggestions"
+version = "0.1.0"
+description = "Recommend ranked social network accounts using set-based follow graphs"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
