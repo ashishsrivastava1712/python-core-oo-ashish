@@ -87,3 +87,7 @@ python t01-p05-webhook-payload-validator-using-type-hints/src/payment_validator/
 ## Author
 
 Ashish Srivastava
+
+## Verification
+
+All 5 problem packages have been verified with `python -m py_compile` and direct module imports.
