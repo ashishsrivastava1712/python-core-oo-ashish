@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixing-circular-import-banking-package"
+version = "0.1.0"
+description = "Demonstrates circular import resolution patterns in a Python banking package."
+requires-python = ">=3.10"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src/solution_a"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
