@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signup-form-validators-module"
+version = "0.1.0"
+description = "Reusable email and password validation module for signup workflows."
+requires-python = ">=3.10"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
