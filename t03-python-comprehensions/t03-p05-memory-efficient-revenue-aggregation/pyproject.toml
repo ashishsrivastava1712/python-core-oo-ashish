@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-efficient-revenue-aggregation"
+version = "0.1.0"
+description = "Compare peak memory consumption of list comprehensions vs. generator expressions using tracemalloc."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
