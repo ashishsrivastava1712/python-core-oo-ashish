@@ -1,0 +1,5 @@
+# Local virtual environments and Python bytecode artifacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
