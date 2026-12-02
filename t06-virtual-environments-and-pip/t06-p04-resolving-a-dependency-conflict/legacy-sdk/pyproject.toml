@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "legacy-sdk"
+version = "1.1"
+description = "Legacy SDK updated to support urllib3 2.x"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+dependencies = [
+    "urllib3>=2",
+]
+
+[tool.setuptools]
+py-modules = ["legacy"]

@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: legacy-sdk
+Version: 1.1
+Summary: Legacy SDK updated to support urllib3 2.x
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.11
+Requires-Dist: urllib3>=2

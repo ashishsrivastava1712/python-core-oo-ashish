@@ -1,0 +1,7 @@
+README.md
+pyproject.toml
+dependency_separation_demo.egg-info/PKG-INFO
+dependency_separation_demo.egg-info/SOURCES.txt
+dependency_separation_demo.egg-info/dependency_links.txt
+dependency_separation_demo.egg-info/requires.txt
+dependency_separation_demo.egg-info/top_level.txt

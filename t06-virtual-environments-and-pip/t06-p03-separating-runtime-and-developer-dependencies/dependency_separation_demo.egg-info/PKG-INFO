@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: dependency-separation-demo
+Version: 0.1.0
+Summary: Demonstrates splitting runtime packages from optional developer tooling
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.11
+Requires-Dist: requests
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
+Requires-Dist: mypy; extra == "dev"
