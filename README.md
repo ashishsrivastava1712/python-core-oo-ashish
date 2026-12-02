@@ -10,4 +10,4 @@ Author: Ashish Srivastava
 - **T03**: Python Comprehensions and Generators (`t03-p01` to `t03-p05`)
 - **T04**: Python Functions, Closures, and Decorators (`t04-p01` to `t04-p05`)
 
-Documentation synced (rev 39). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 40). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
