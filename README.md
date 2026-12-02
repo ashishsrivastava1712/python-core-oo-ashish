@@ -9,4 +9,4 @@ Author: Ashish Srivastava
 - **T02**: Python Collections (`t02-p01` to `t02-p05`)
 - **T03**: Python Comprehensions and Generators (`t03-p01` to `t03-p05`)
 
-Documentation synced (rev 30). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 31). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
