@@ -1,0 +1,13 @@
+# Virtual environments
+**/.venv/
+**/.venv2/
+**/venv/
+**/env/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# Temporary comparison files
+**/original.txt
+**/rebuilt.txt
