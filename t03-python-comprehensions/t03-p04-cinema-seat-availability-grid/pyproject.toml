@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cinema-seat-availability-grid"
+version = "0.1.0"
+description = "Analyze a 2D cinema seat map for open seat labels and row/column occupancy percentages."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
