@@ -1,0 +1,7 @@
+legacy.py
+pyproject.toml
+legacy_sdk.egg-info/PKG-INFO
+legacy_sdk.egg-info/SOURCES.txt
+legacy_sdk.egg-info/dependency_links.txt
+legacy_sdk.egg-info/requires.txt
+legacy_sdk.egg-info/top_level.txt

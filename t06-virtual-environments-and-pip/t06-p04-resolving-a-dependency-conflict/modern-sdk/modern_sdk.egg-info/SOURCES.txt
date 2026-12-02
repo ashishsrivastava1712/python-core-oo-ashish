@@ -1,0 +1,7 @@
+modern.py
+pyproject.toml
+modern_sdk.egg-info/PKG-INFO
+modern_sdk.egg-info/SOURCES.txt
+modern_sdk.egg-info/dependency_links.txt
+modern_sdk.egg-info/requires.txt
+modern_sdk.egg-info/top_level.txt

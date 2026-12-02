@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: modern-sdk
+Version: 1.0
+Summary: Modern SDK requiring urllib3 2.0 or newer
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.11
+Requires-Dist: urllib3>=2
