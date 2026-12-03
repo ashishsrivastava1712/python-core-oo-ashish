@@ -11,4 +11,4 @@ Author: Ashish Srivastava
 - **T04**: Python Functions, Closures, and Decorators (`t04-p01` to `t04-p05`)
 - **T05**: Python Modules and Package Architecture (`t05-p01` to `t05-p05`)
 
-Documentation synced (rev 48). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 49). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
