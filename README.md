@@ -12,4 +12,4 @@ Author: Ashish Srivastava
 - **T05**: Python Modules and Package Architecture (`t05-p01` to `t05-p05`)
 - **T06**: Virtual Environments, Pip, and Dependency Management (`t06-p01` to `t06-p05`)
 
-Documentation synced (rev 59). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 60). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
