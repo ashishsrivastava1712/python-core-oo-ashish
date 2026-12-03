@@ -9,4 +9,4 @@ Author: Ashish Srivastava
 - **T02**: Python Collections (`t02-p01` to `t02-p05`)
 - **T03**: Python Comprehensions and Generators (`t03-p01` to `t03-p05`)
 
-Run each module with `PYTHONPATH=src python -m <package>` inside its problem directory.
+All modules include type hints, docstrings, inline comments, and standalone execution entry points.
