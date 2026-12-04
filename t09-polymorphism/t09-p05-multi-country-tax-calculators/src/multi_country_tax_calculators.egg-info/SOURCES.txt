@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/multi_country_tax_calculators.egg-info/PKG-INFO
+src/multi_country_tax_calculators.egg-info/SOURCES.txt
+src/multi_country_tax_calculators.egg-info/dependency_links.txt
+src/multi_country_tax_calculators.egg-info/top_level.txt
+src/tax/__init__.py
+src/tax/base.py
+src/tax/calculator.py
+src/tax/policies.py
+src/tax/registry.py
