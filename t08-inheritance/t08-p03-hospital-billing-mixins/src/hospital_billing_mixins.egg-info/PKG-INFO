@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: hospital-billing-mixins
+Version: 0.1.0
+Summary: Hospital invoice persistence using cooperative mixins and MRO
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.11
