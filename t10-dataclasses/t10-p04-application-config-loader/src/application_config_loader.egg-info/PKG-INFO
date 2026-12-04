@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: application-config-loader
+Version: 0.1.0
+Summary: Safe JSON configuration loading, serialization, and copy updates with dataclasses
+Author: Ashish Srivastava
+Author-email: isroasaws@gmail.com
+Requires-Python: >=3.10

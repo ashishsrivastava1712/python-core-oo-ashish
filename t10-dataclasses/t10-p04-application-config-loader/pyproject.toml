@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "application-config-loader"
+version = "0.1.0"
+description = "Safe JSON configuration loading, serialization, and copy updates with dataclasses"
+readme = "README.md"
+authors = [{ name = "Ashish Srivastava", email = "isroasaws@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
