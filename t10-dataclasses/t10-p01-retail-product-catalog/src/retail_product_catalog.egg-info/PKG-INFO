@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: retail-product-catalog
+Version: 0.1.0
+Summary: Immutable retail product catalog modeled with frozen Python dataclasses
+Author: Ashish Srivastava
+Author-email: isroasaws@gmail.com
+Requires-Python: >=3.10
