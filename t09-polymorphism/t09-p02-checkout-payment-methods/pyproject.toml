@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "checkout-payment-methods"
+version = "0.1.0"
+description = "Duck-typed checkout workflow supporting Card, UPI, and Wallet payment channels"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Ashish Srivastava", email = "isroasaws@gmail.com" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.black]
+line-length = 88
+
+[tool.ruff]
+line-length = 88
+
+[tool.mypy]
+strict = true
