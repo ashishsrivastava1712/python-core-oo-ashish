@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "validated-order-line-items"
+version = "0.1.0"
+description = "Order and line-item models with dataclass __post_init__ validation and computed totals"
+readme = "README.md"
+authors = [{ name = "Ashish Srivastava", email = "isroasaws@gmail.com" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
