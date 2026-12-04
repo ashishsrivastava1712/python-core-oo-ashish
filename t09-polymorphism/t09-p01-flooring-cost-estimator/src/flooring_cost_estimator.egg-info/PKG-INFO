@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: flooring-cost-estimator
+Version: 0.1.0
+Summary: Flooring cost estimation across mixed room geometries using polymorphism
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.10
