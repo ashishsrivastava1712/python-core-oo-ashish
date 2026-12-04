@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+src/bank/__init__.py
+src/bank/events.py
+src/event_sourced_account.egg-info/PKG-INFO
+src/event_sourced_account.egg-info/SOURCES.txt
+src/event_sourced_account.egg-info/dependency_links.txt
+src/event_sourced_account.egg-info/top_level.txt
