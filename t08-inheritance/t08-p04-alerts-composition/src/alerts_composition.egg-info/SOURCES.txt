@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+src/alerts/__init__.py
+src/alerts/composition.py
+src/alerts/inheritance.py
+src/alerts_composition.egg-info/PKG-INFO
+src/alerts_composition.egg-info/SOURCES.txt
+src/alerts_composition.egg-info/dependency_links.txt
+src/alerts_composition.egg-info/top_level.txt

@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: alerts-composition
+Version: 0.1.0
+Summary: Notification system contrasting inheritance with composition
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.11

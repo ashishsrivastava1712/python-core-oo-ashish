@@ -6,5 +6,12 @@ Author: Ashish Srivastava
 
 ## Completed Topics
 - **T01**: Python Syntax, Dynamic Typing, and Type Hints (`t01-p01` to `t01-p05`)
+- **T02**: Python Collections (`t02-p01` to `t02-p05`)
+- **T03**: Python Comprehensions and Generators (`t03-p01` to `t03-p05`)
+- **T04**: Python Functions, Closures, and Decorators (`t04-p01` to `t04-p05`)
+- **T05**: Python Modules and Package Architecture (`t05-p01` to `t05-p05`)
+- **T06**: Virtual Environments, Pip, and Dependency Management (`t06-p01` to `t06-p05`)
+- **T07**: Object-Oriented Python: Classes and Objects (`t07-p01` to `t07-p05`)
+- **T08**: Inheritance, Mixins, Composition, and Template Method (`t08-p01` to `t08-p05`)
 
-Documentation synced (rev 68). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 75). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
