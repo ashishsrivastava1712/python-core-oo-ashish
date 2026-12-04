@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: multi-country-tax-calculators
+Version: 0.1.0
+Summary: Multi-country tax calculation using Strategy pattern and a decorator registry
+Author-email: Ashish Srivastava <isroasaws@gmail.com>
+Requires-Python: >=3.10
