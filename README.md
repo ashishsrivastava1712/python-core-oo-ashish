@@ -14,5 +14,6 @@ Author: Ashish Srivastava
 - **T07**: Object-Oriented Python: Classes and Objects (`t07-p01` to `t07-p05`)
 - **T08**: Inheritance, Mixins, Composition, and Template Method (`t08-p01` to `t08-p05`)
 - **T09**: Polymorphism, ABCs, Strategy, and Factory Patterns (`t09-p01` to `t09-p05`)
+- **T10**: Python Dataclasses, Immutability, and Validation (`t10-p01` to `t10-p05`)
 
-Documentation synced (rev 82). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
+Documentation synced (rev 88). Run modules with `PYTHONPATH=src python -m <package>` inside each problem directory.
