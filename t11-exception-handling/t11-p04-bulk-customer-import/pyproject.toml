@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bulk-customer-import"
+version = "0.1.0"
+description = "Bulk customer record validation and error aggregation using ExceptionGroup"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]

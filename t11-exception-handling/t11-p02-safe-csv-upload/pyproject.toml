@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safe-csv-upload"
+version = "0.1.0"
+description = "Resilient CSV payment ingestion with custom exceptions and guaranteed lock cleanup"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ashish Srivastava", email = "isroasaws@gmail.com" },
+]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
