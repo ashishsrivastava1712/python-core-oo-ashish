@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: order-fulfillment-saga
+Version: 0.1.0
+Summary: Order fulfillment workflow orchestrator with reverse-order compensating rollbacks
+Author: Ashish Srivastava
+Author-email: isroasaws@gmail.com
+Requires-Python: >=3.11
