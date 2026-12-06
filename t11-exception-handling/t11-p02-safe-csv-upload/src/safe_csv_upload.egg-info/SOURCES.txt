@@ -1,7 +1,0 @@
-pyproject.toml
-src/payments/__init__.py
-src/payments/processor.py
-src/safe_csv_upload.egg-info/PKG-INFO
-src/safe_csv_upload.egg-info/SOURCES.txt
-src/safe_csv_upload.egg-info/dependency_links.txt
-src/safe_csv_upload.egg-info/top_level.txt
